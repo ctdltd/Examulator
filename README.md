@@ -8,7 +8,10 @@ This repository holds the program downloads. Question pools are published separa
 downloads them for you automatically. Optionally, you can download and copy them into the pool 
 directory yourself if you so wish. The pool repositories are
 [ctdltd/Examulator-Pools-v2](https://github.com/ctdltd/Examulator-Pools-v2) and
-[ctdltd/Examulator-Pools-v3](https://github.com/ctdltd/Examulator-Pools-v3) 
+[ctdltd/Examulator-Pools-v3](https://github.com/ctdltd/Examulator-Pools-v3) . Lastly, if you are
+looking for the diagnostic programs which can aid us in diagnosing issues you may be having
+with your exam results, those programs are located in 
+[ctdltd/Examulator-Diagnostics](https://github.com/ctdltd/Examulator-Diagnostics)
 
 ## Downloads
 
@@ -21,7 +24,6 @@ Get the files from the [latest release](https://github.com/ctdltd/Examulator/rel
 | `Examulator-Program-osx_x64-{version}.zip` | macOS on Intel |
 | `Examulator-Program-linux_x64-{version}.zip` | Linux (x64) |
 | `Examulator-{version}.apk` | Android, for side-loading (the same app is on Google Play) |
-| `Examulator-Diagnostics-{platform}-{version}.zip` | Support tool for reading diagnostic exports (not needed to use the app) |
 | `SHA256SUMS.txt` | Checksums for every file in the release |
 
 ## Installing
