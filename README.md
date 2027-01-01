@@ -53,6 +53,15 @@ Newest first.
 
 <!-- changelog -->
 
+### 27001.0000 - 2027-01-01
+
+**Programs:** Examulator (PC) · Examulator (Android) · Examulator3 (PC) · Examulator3 (Android)
+
+- Choosing an exam now takes two steps: pick a certifying body, then its exam. Your installed exams are one tap away at the top.
+- Every certifying body with question pools is now listed, including CompTIA, EC-Council, CSA and IAPP. New bodies and exams appear as soon as their pools are published.
+- Question pools and updates now come from GitHub only.
+- PC: the diagnostics tools have their own download page, github.com/ctdltd/Examulator-Diagnostics, so they are no longer mixed in with the program.
+
 ### 26331.1507 - 2026-11-27
 
 **Programs:** Examulator (PC) · Examulator (Android) · Examulator3 (PC) · Examulator3 (Android) · Examulator Diagnostics
